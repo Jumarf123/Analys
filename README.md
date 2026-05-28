@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/Jumarf123/Analys/releases/download/4.2/Analys.exe">
-    <img alt="Download RSS-Analys" src="https://img.shields.io/badge/Скачать%20%2F%20Download-Analys.exe-2ea043?style=for-the-badge&logo=github&logoColor=white" />
+    <img alt="Download Analys" src="https://img.shields.io/badge/Скачать%20%2F%20Download-Analys.exe-2ea043?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
